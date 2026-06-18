@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GUTM750605HNLTRR02
+GUTM750605HNLTRR02
